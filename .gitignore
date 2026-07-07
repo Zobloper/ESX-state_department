@@ -1,0 +1,21 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs / temp
+*.log
+*.tmp
+tmp/
+
+# Local-only config overrides (uncomment if you split secrets out)
+# config.local.lua
+
+# Node (only if you later add a build step for the NUI)
+node_modules/
+dist/

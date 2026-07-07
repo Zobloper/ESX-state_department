@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage" class="hidden">
+    <div class="book" id="book" data-open="false">
+
+      <!-- COVER -->
+      <section class="cover" id="cover">
+        <div class="cover-inner">
+          <div class="arc-top">UNITED STATES OF AMERICA</div>
+          <div class="seal" id="sealCover"></div>
+          <h1 class="cover-title">PASSPORT</h1>
+          <div class="cover-sub">PASSEPORT &nbsp;&middot;&nbsp; PASAPORTE</div>
+          <div class="chip" title="Biometric"></div>
+          <div class="cover-hint">click to open</div>
+        </div>
+      </section>
+
+      <!-- DATA PAGE -->
+      <section class="page" id="page">
+        <div class="ribbon hidden" id="ribbon">PRESENTED FOR INSPECTION</div>
+        <header class="page-head">
+          <div class="page-head-seal" id="sealPage"></div>
+          <div class="page-head-text">
+            <div class="head-line-1">UNITED STATES OF AMERICA</div>
+            <div class="head-line-2">Department of State</div>
+          </div>
+          <div class="page-type">
+            <span class="type-label">Type</span><span class="type-val" id="fType">P</span>
+            <span class="type-label">Code</span><span class="type-val" id="fCode">USA</span>
+            <span class="type-label">Passport No.</span><span class="type-val mono" id="fNo">—</span>
+          </div>
+        </header>
+
+        <div class="page-body">
+          <div class="photo-col">
+            <div class="photo-frame"><img id="fPhoto" alt="photo" /></div>
+            <div class="sig-block">
+              <div class="sig-name" id="fSig">—</div>
+              <div class="sig-rule"></div>
+              <div class="sig-cap">Holder's signature</div>
+            </div>
+          </div>
+
+          <div class="field-col">
+            <div class="field"><span class="f-label">Surname</span><span class="f-val" id="fSurname">—</span></div>
+            <div class="field"><span class="f-label">Given names</span><span class="f-val" id="fGiven">—</span></div>
+            <div class="field"><span class="f-label">Nationality</span><span class="f-val" id="fNat">United States of America</span></div>
+            <div class="row-2">
+              <div class="field"><span class="f-label">Date of birth</span><span class="f-val" id="fDob">—</span></div>
+              <div class="field"><span class="f-label">Sex</span><span class="f-val" id="fSex">—</span></div>
+            </div>
+            <div class="field"><span class="f-label">Place of birth</span><span class="f-val" id="fPob">—</span></div>
+            <div class="row-2">
+              <div class="field"><span class="f-label">Date of issue</span><span class="f-val" id="fIssue">—</span></div>
+              <div class="field"><span class="f-label">Date of expiration</span><span class="f-val" id="fExp">—</span></div>
+            </div>
+            <div class="field"><span class="f-label">Authority</span><span class="f-val" id="fAuth">United States Department of State</span></div>
+          </div>
+        </div>
+
+        <div class="mrz">
+          <div id="mrz1">P&lt;USA</div>
+          <div id="mrz2">&lt;&lt;&lt;</div>
+        </div>
+
+        <button class="close-btn" id="closeBtn" aria-label="Close">&times;</button>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
